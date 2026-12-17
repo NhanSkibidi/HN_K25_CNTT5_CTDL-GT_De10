@@ -4,7 +4,7 @@
 - **Họ tên:** Lương Thiện Nhân
 - **Lớp:** CNNT5
 - **Link repository:** https://github.com/NhanSkibidi/HN_K25_CNTT5_CTDL-GT_De10
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** https://share.gemini.google/4tijMP7ieSsU
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
 ## 4.6. Máy rời hàng chờ
